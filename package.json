@@ -1,5 +1,5 @@
 {
-	"name": "n8n-nodes-verificaremail",
+	"name": "@gabriel-300/n8n-nodes-verificaremail",
 	"version": "0.1.3",
 	"description": "n8n community node to verify email addresses using the Emailable API",
 	"license": "MIT",
