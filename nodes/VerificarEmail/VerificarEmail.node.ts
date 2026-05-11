@@ -6,7 +6,7 @@ export class VerificarEmail implements INodeType {
 		// Basic node details will go here
         displayName: 'Verificar Email',
 name: 'verificarEmail',
-icon: 'file:email.png',
+icon: 'file:email.svg',
 group: ['transform'],
 version: 1,
 subtitle: '={{$parameter["operation"] + ": " + $parameter["resource"]}}',

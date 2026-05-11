@@ -1,0 +1,4 @@
+allowBuilds:
+  eslint-plugin-n8n-nodes-base: set this to true or false
+  isolated-vm: set this to true or false
+  unrs-resolver: set this to true or false
