@@ -92,6 +92,6 @@ jobs:
       - name: Publish to npm
         run: |
           [ -n "$NPM_TOKEN" ] && npm config set //registry.npmjs.org/:_authToken "$NPM_TOKEN"
-          npm publish --access public --provenance
+          npm publish --access public --provenance --ignore-scripts
         env:
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
